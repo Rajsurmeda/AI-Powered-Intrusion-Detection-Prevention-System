@@ -1,0 +1,8 @@
+timestamp,source_ip,destination_ip,prediction,threat_score,threat_level,action,status
+2026-12-14 18:40:00,192.168.1.10,192.168.1.20,Anomaly,85,Critical,Block (Simulated),Critical Threat Blocked
+2026-12-14 18:54:09,192.168.1.10,192.168.1.20,Anomaly,53,Medium,Monitor,Suspicious Traffic Monitored
+2026-12-14 18:54:09,192.168.1.10,192.168.1.20,Anomaly,53,Medium,Monitor,Suspicious Traffic Monitored
+2026-12-14 18:54:09,192.168.1.10,192.168.1.20,Anomaly,53,Medium,Monitor,Suspicious Traffic Monitored
+2026-12-14 18:54:22,192.168.1.10,192.168.1.20,Anomaly,53,Medium,Monitor,Suspicious Traffic Monitored
+2026-12-14 18:54:42,192.168.1.10,192.168.1.20,Anomaly,53,Medium,Monitor,Suspicious Traffic Monitored
+2026-12-14 18:54:52,192.168.1.10,192.168.1.20,Anomaly,53,Medium,Monitor,Suspicious Traffic Monitored
